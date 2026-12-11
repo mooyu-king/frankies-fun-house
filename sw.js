@@ -1,5 +1,5 @@
-const CACHE_NAME = "frankies-fun-house-shell-v1";
-const CORE_ASSETS = [
+const CACHE_NAME = "frankies-fun-house-shell-v1-footer-746e12ffbc";
+const CORE_ASSETS = ["/footer-games-scroll-746e12ffbc.css","/footer-games-scroll-746e12ffbc.js",
   "/",
   "/manifest.webmanifest",
   "/frankies-fun-house-logo.webp",
