@@ -1,5 +1,5 @@
-const CACHE_NAME = "frankies-fun-house-shell-v1-footer-746e12ffbc-footer-41df5a5680-footer-f73bbdfdb2";
-const CORE_ASSETS = ["/footer-games-scroll-f73bbdfdb2.css","/footer-games-scroll-f73bbdfdb2.js","/footer-games-scroll-41df5a5680.css","/footer-games-scroll-41df5a5680.js","/footer-games-scroll-746e12ffbc.css","/footer-games-scroll-746e12ffbc.js",
+const CACHE_NAME = "frankies-fun-house-shell-v1-footer-746e12ffbc-footer-41df5a5680-footer-f73bbdfdb2-footer-5f18baa366c9";
+const CORE_ASSETS = ["/footer-games-scroll-5f18baa366c9.css","/footer-games-scroll-5f18baa366c9.js","/footer-games-scroll-f73bbdfdb2.css","/footer-games-scroll-f73bbdfdb2.js","/footer-games-scroll-41df5a5680.css","/footer-games-scroll-41df5a5680.js","/footer-games-scroll-746e12ffbc.css","/footer-games-scroll-746e12ffbc.js",
   "/",
   "/manifest.webmanifest",
   "/frankies-fun-house-logo.webp",
