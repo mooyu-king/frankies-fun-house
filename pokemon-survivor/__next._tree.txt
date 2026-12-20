@@ -1,5 +1,5 @@
-:HL["/_next/static/css/162cc55e67baa7a9.css","style"]
+:HL["/_next/static/css/03cb29e13fa6a0d7.css","style"]
 :HL["/_next/static/css/9cb6973a0cd3fa39.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"pokemon-survivor","h":96,"c":"$Q2"}]]
-0:{"b":"Fj41EbbJesZuOY2cOzOsY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WaYOw8TBHtJZi6QMUvOyy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
